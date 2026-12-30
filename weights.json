@@ -1,0 +1,40 @@
+{
+  "avss_b5.pth": {
+    "bytes": 447682353,
+    "epoch": 11,
+    "sha256": "c469b5f179c0b9f550b3a58d936c82994dd109b6e1941595be5f35efdd8aa56f"
+  },
+  "avss_r50.pth": {
+    "bytes": 218811065,
+    "epoch": 21,
+    "sha256": "3e3a4c344816422f9f52ce9bdb400f94b6d00416ac7b12257e70e63586d7cbc3"
+  },
+  "ms3_b5.pth": {
+    "bytes": 447666183,
+    "epoch": 41,
+    "sha256": "9de82ca5b1a2d4fed793d765cec3f462be570f3f6a5d7a5a77bf8e749783ab3b"
+  },
+  "ms3_r50.pth": {
+    "bytes": 218801005,
+    "epoch": 51,
+    "sha256": "27dccb695a779e6d105209e43806bb2d111cfb1078e67b27c8a426047991a6b6"
+  },
+  "s4_b5.pth": {
+    "bytes": 447607197,
+    "epoch": 25,
+    "sha256": "cf64c230f9933fe856adb08d3253b358ed9ddfb40acbf87125e33649a2d1d864"
+  },
+  "s4_r50.pth": {
+    "bytes": 218795297,
+    "epoch": 10,
+    "sha256": "540a5750e3a87799b00137aaff1e88820159856d61afcdec41ee5aef9f8cc667"
+  },
+  "vggish-10086976.pth": {
+    "bytes": 288567937,
+    "sha256": "10086976245803799d9194e9a73d9b6c1549c71d1b80106f5cade5608a561f4b"
+  },
+  "vggish.pth": {
+    "bytes": 288568923,
+    "sha256": "36229c3a75f88b4374a1c2577ac785adaab719528b208d074ff274c08505712c"
+  }
+}

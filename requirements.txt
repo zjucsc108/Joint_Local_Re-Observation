@@ -1,0 +1,14 @@
+# Linux, CPython 3.8. Install CUDA Toolkit 11.8 (including nvcc) separately.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.0.1+cu118
+torchvision==0.15.2+cu118
+numpy==1.23.5
+scipy==1.10.1
+Pillow==9.5.0
+opencv-python==5.0.0.93
+soundfile==0.12.1
+# resampy uses pkg_resources for its filter tables.
+setuptools==68.2.2
+resampy==0.4.2
+numba==0.58.1
+llvmlite==0.41.1

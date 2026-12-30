@@ -1,0 +1,13 @@
+task,backbone,mode,J,F
+ms3,b5,Global,62.09,73.13
+ms3,b5,Refined,64.34,75.09
+ms3,r50,Global,52.28,63.92
+ms3,r50,Refined,54.60,66.25
+s4,b5,Global,82.45,90.17
+s4,b5,Refined,83.95,91.33
+s4,r50,Global,75.02,85.36
+s4,r50,Refined,76.72,86.50
+avss,b5,Global,37.68,42.47
+avss,b5,Refined,41.41,46.61
+avss,r50,Global,28.81,33.11
+avss,r50,Refined,31.67,36.78
